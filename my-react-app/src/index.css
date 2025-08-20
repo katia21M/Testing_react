@@ -1,0 +1,24 @@
+/*
+ * This file contains custom styles and
+ * the base Tailwind directives for your project.
+ */
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom styles and fonts will go here */
+/* Custom styles from the original HTML */
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #fff9f0 0%, #fff5eb 100%);
+}
+
+.cheayto-gradient {
+    background: linear-gradient(90deg, #FF6B6B 0%, #FF8E53 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+/* ... and the rest of your custom CSS ... */
